@@ -13,6 +13,8 @@ export interface SiteConfig {
   readonly author: {
     readonly name: string;
     readonly url: string;
+    /** La ficha del proyecto en la web del autor. */
+    readonly projectUrl: string;
   };
   /** El aviso legal y la privacidad, los de la web del autor (D24, D37). */
   readonly legal: {
@@ -48,6 +50,9 @@ export const SITE_CONFIG: SiteConfig = {
   author: {
     name: 'Iván Chesa Lapena',
     url: 'https://ivanchesa.com',
+    // La ficha del proyecto en su web: cómo está hecho, contado para quien contrata (con la barra
+    // final, como las sirve ivanchesa.com)
+    projectUrl: 'https://ivanchesa.com/proyectos/tierra-luna-sol/',
   },
   // Con la barra final, que es como las sirve ivanchesa.com (sin ella, redirige; 200 el 10-11).
   legal: {

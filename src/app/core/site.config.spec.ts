@@ -16,6 +16,7 @@ describe('SITE_CONFIG', () => {
   it('está en español y enlaza con la web del autor', () => {
     expect(SITE_CONFIG.lang).toBe('es');
     expect(SITE_CONFIG.author.url).toBe('https://ivanchesa.com');
+    expect(SITE_CONFIG.author.projectUrl).toBe('https://ivanchesa.com/proyectos/tierra-luna-sol/');
   });
 
   // El dominio pasa a ivanchesa.com (revisión del bloque D, D5): el subdominio del proyecto, en él.
