@@ -3,6 +3,7 @@ import { Title } from '@angular/platform-browser';
 import { provideRouter, TitleStrategy, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { routes } from './app.routes';
+import { SITE_CONFIG } from './core/site.config';
 import { SiteTitleStrategy } from './core/site-title.strategy';
 
 describe('rutas', () => {
@@ -40,6 +41,15 @@ describe('rutas', () => {
     await harness.navigateByUrl(url);
     expect(h1()).toBe(heading);
     expect(title()).toBe(pageTitle);
+  });
+
+  it('«Sobre el proyecto»: «Autor» enlaza la ficha del proyecto en la web del autor, en la misma pestaña', async () => {
+    await harness.navigateByUrl('/sobre-el-proyecto');
+    const enlace = (harness.routeNativeElement as HTMLElement).querySelector<HTMLAnchorElement>(
+      `#autor ~ p a[href="${SITE_CONFIG.author.projectUrl}"]`,
+    );
+    expect(enlace?.textContent?.trim()).toBe('la ficha del proyecto');
+    expect(enlace?.hasAttribute('target')).toBe(false);
   });
 
   it.each([

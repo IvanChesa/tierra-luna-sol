@@ -2,6 +2,13 @@
 
 Los cambios de cada versión publicada en [tierra-luna-sol.ivanchesa.com](https://tierra-luna-sol.ivanchesa.com). El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y las versiones, [SemVer](https://semver.org/lang/es/). El detalle de cada fase está en su informe (`docs/informes/fase-N.md`) y su revisión (`docs/revisiones/fase-N.md`).
 
+## [1.0.2] - 2026-12-01
+
+Un enlace nuevo, sin cambios en el explorador.
+
+### Añadido
+- «Sobre el proyecto» → «Autor» enlaza también la ficha del proyecto en ivanchesa.com (https://ivanchesa.com/proyectos/tierra-luna-sol/), para que quien llega aquí vea cómo está hecho (revisión de SEO de ivanchesa.com, 01-12).
+
 ## [1.0.1] - 2026-11-17
 
 La versión de cierre: lo que salió en la revisión del bloque F (`docs/revisiones/bloque-F.md`) y las decisiones de Iván del 17-11 (fase 11b, `docs/informes/fase-11b.md`).
@@ -47,5 +54,6 @@ La primera versión pública, con todas las funcionalidades del plan (`docs/PLAN
 ### Despliegue
 - Cloudflare Pages desde GitHub Actions: vista previa por rama y producción por etiqueta `v*`, con el build verificado por el CI y comprobado tras publicar (fases 4 y 11).
 
+[1.0.2]: https://github.com/IvanChesa/tierra-luna-sol/releases/tag/v1.0.2
 [1.0.1]: https://github.com/IvanChesa/tierra-luna-sol/releases/tag/v1.0.1
 [1.0.0]: https://github.com/IvanChesa/tierra-luna-sol/releases/tag/v1.0.0
