@@ -723,3 +723,5 @@ El bloque F termina aquí, con la fase 10 fusionada en `main`. La fase 11 (el la
   - la difusión y la vista previa del enlace en una app;
   - opcional: el sitemap en Search Console, el entorno `production` y el ruleset de etiquetas en GitHub, `AGENTS.md` y los dos worktrees temporales.
 
+
+- 01-12-2026 · Enlace a la ficha (rama `enlace-ficha`) · Hecho: «Sobre el proyecto» → «Autor» enlaza la ficha del proyecto en ivanchesa.com, tras la revisión de SEO de ivanchesa.com del 01-12; `npm run check` en verde. Publicado como v1.0.2, por orden de Iván («revísalo y publícalo automáticamente»).
